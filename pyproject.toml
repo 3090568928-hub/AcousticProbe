@@ -1,0 +1,11 @@
+[project]
+name = "acousticprobe"
+version = "1.0.0"
+description = "Pure NumPy offline multi-speaker sub-sample delay calibration & room-mode analyzer"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26"]
+
+[project.scripts]
+acousticprobe = "acoustic_probe:main"
